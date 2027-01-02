@@ -1643,9 +1643,9 @@
         }
         if (addr.includes("sigra") || addr.includes("naipokhari")) {
           return [
-            { landmark: "Shri Kashi Vishwanath Temple", distance: "~2.8 km" },
-            { landmark: "Dashashwamedh Ghat", distance: "~3.1 km" },
-            { landmark: "Varanasi Junction (Cantt)", distance: "~2.2 km" },
+            { landmark: "Shri Kashi Vishwanath Temple", distance: "~1.8 km" },
+            { landmark: "Dashashwamedh Ghat", distance: "~1.5 km" },
+            { landmark: "Varanasi Junction (Cantt)", distance: "~2.0 km" },
           ];
         }
         if (addr.includes("lanka") || addr.includes("durga temple")) {
@@ -1669,16 +1669,16 @@
           ];
         }
         return [
-          { landmark: "Shri Kashi Vishwanath Temple", distance: "~0.4 – 1.2 km (near Godowlia / Ghat corridor)" },
-          { landmark: "Dashashwamedh Ghat", distance: "~0.4 – 1.0 km" },
+          { landmark: "Shri Kashi Vishwanath Temple", distance: "~2.0 – 3.0 km (near Godowlia / Ghat corridor)" },
+          { landmark: "Dashashwamedh Ghat", distance: "~2.0 – 2.5 km" },
           { landmark: "Varanasi Junction (Cantt)", distance: "~4.0 km" },
         ];
       }
       if (hotel.city === "ayodhya") {
         return [
-          { landmark: "Shri Ram Janmabhoomi Mandir", distance: addr.includes("kosi") ? "~1.8 km" : "~2.2 – 3.0 km via Ram Path" },
+          { landmark: "Shri Ram Janmabhoomi Mandir", distance: addr.includes("kosi") ? "~1.8 km" : "~0.8 – 1.0 km via Ram Path" },
           { landmark: "Kosi Parikrama / Ram Path", distance: "Directly on/near route" },
-          { landmark: "Ayodhya Dham Junction", distance: "~3.5 – 5.0 km" },
+          { landmark: "Ayodhya Dham Junction", distance: "~2 km" },
         ];
       }
       if (hotel.city === "haridwar") {
